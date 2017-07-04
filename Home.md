@@ -1,5 +1,6 @@
 # Material Dialog Wiki
-contents
+
+## Contents
 
 * Installation
 * Usage / Examples
