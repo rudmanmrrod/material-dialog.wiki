@@ -3,4 +3,4 @@
 ## Contents
 
 * [Installation](https://github.com/rudmanmrrod/material-dialog/wiki/Installation)
-* Usage / Examples
+* [Usage / Examples](https://github.com/rudmanmrrod/material-dialog/wiki/Usage---Example)
