@@ -2,5 +2,5 @@
 
 ## Contents
 
-* Installation
+* [Installation](https://github.com/rudmanmrrod/material-dialog/wiki/Installation)
 * Usage / Examples
