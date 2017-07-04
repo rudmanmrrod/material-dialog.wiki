@@ -1,5 +1,3 @@
-#Installation
-
 Download the source here
 
 Include materialize css and js in head, materialize.js require jQuery.
